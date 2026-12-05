@@ -1,4 +1,2 @@
-input.txt
-simple-input.txt
-simple-input-2.txt
+*input*.txt
 __pycache__
