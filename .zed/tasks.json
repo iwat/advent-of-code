@@ -1,0 +1,8 @@
+[
+  {
+    "label": "uv run current file",
+    "command": "uv",
+    "args": ["run", "$ZED_FILE"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
